@@ -1,0 +1,6 @@
+# Internal patent-disclosure draft — not for publication
+PATENT_IDF.md
+
+.venv/
+__pycache__/
+*.pyc

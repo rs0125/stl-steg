@@ -1,0 +1,16 @@
+# Pinned to the versions used for the run documented in report.md and
+# docs/09-results.md, so those numbers are reproducible. Relax the pins if you
+# only want the library and not the exact experimental environment.
+
+numpy==2.5.1
+reedsolo==1.7.0
+
+# Post-quantum signatures (Falcon-padded-512 via PQClean bindings).
+# stlmark/pqc.py falls back to liboqs-python, then to Ed25519 as a clearly
+# flagged classical stand-in, if this will not build on your platform.
+pqcrypto==0.4.0
+
+# Experiments only. matplotlib draws the plots; trimesh synthesises test meshes
+# and is never imported on the watermarking path.
+matplotlib==3.11.0
+trimesh==4.12.2
